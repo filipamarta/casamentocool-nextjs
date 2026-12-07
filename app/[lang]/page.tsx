@@ -19,7 +19,7 @@ export default async function Page({ params }: { params: Promise<Params> }) {
 
   return (
     <>
-      <Header dictionary={dictionary.header} />
+      <Header dictionary={dictionary.header} lang={lang as Locale} />
       <main className={styles.main}>
         <TopCarousel dictionary={dictionary.topcarousel} />
         <About dictionary={dictionary.about} />

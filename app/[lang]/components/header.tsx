@@ -7,11 +7,14 @@ import type { getDictionary } from "@/get-dictionary";
 import LocaleSwitcher from "./locale-switcher";
 import { useEffect } from "react";
 import { headerAnimations } from "../lib/utils";
+import { Locale } from "@/i18n-config";
 
 export default function Header({
   dictionary,
+  lang,
 }: {
   dictionary: Awaited<ReturnType<typeof getDictionary>>["header"];
+  lang: Locale;
 }) {
   useEffect(() => {
     headerAnimations();
@@ -19,7 +22,7 @@ export default function Header({
 
   return (
     <header className={styles.header}>
-      <Link href={"/"} className={styles.logo}>
+      <Link href={`/${lang}`} className={styles.logo}>
         <Image
           src="/casamentocool-logo-dark.svg"
           alt={dictionary.logoAltText}
@@ -30,32 +33,32 @@ export default function Header({
       </Link>
       <ul>
         <li>
-          <Link href="/#about" scroll={true}>
+          <Link href={`/${lang}#about`} scroll={true}>
             {dictionary.menu1}
           </Link>
         </li>
         <li>
-          <Link href="/#services" scroll={true}>
+          <Link href={`/${lang}#services`} scroll={true}>
             {dictionary.menu2}
           </Link>
         </li>
         <li>
-          <Link href="/#portfolio" scroll={true}>
+          <Link href={`/${lang}#portfolio`} scroll={true}>
             {dictionary.menu3}
           </Link>
         </li>
         <li>
-          <Link href="/#team" scroll={true}>
+          <Link href={`/${lang}#team`} scroll={true}>
             {dictionary.menu4}
           </Link>
         </li>
         <li>
-          <Link href="/#work-packs" scroll={true}>
+          <Link href={`/${lang}#packs`} scroll={true}>
             {dictionary.menu5}
           </Link>
         </li>
         <li>
-          <Link href="/#contacts" scroll={true}>
+          <Link href={`/${lang}#contacts`} scroll={true}>
             {dictionary.menu6}
           </Link>
         </li>

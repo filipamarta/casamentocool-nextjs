@@ -59,7 +59,7 @@ export default async function Layout({
   const { lang } = await params;
 
   return (
-    <html lang={lang as Locale}>
+    <html lang={lang as Locale} data-scroll-behavior="smooth">
       <body>{children}</body>
     </html>
   );

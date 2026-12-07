@@ -7,13 +7,13 @@ export const headerAnimations = () => {
       opacity: [0, 0.2, 0.8, 1],
       transform: ["translateY(-100px)", "none"],
     },
-    { duration: 0.5, delay: 1 }
+    { duration: 0.5, delay: 1 },
   );
 };
 
 export const topCarouselAnimations = () => {
   inView("#top-carousel", (info) => {
-    const titles = info.target.firstElementChild;
+    const titles = info.firstElementChild;
 
     if (titles) {
       animate(
@@ -22,7 +22,7 @@ export const topCarouselAnimations = () => {
           opacity: [0, 0.2, 0.8, 1],
           transform: ["translateX(-100px)", "none"],
         },
-        { duration: 1, easing: "ease-out" }
+        { duration: 1, ease: "easeInOut" },
       );
     }
   });
@@ -31,9 +31,9 @@ export const topCarouselAnimations = () => {
 export const aboutAnimations = () => {
   inView("#about", (info) => {
     animate(
-      info.target.querySelectorAll("p"),
+      info.querySelectorAll("p"),
       { opacity: [0, 0.2, 0.8, 1] },
-      { duration: 0.8, delay: 1 }
+      { duration: 0.8, delay: 1 },
     );
   });
 };
@@ -41,19 +41,19 @@ export const aboutAnimations = () => {
 export const contactsAnimations = () => {
   inView("#contacts", (info) => {
     animate(
-      info.target.querySelectorAll("h2, img"),
+      info.querySelectorAll("h2, img"),
       { opacity: [0, 0.2, 0.8, 1] },
-      { duration: 0.8 }
+      { duration: 0.8 },
     );
     animate(
-      info.target.querySelectorAll("p, h4"),
+      info.querySelectorAll("p, h4"),
       { opacity: [0, 0.2, 0.8, 1] },
-      { duration: 0.8, delay: 0.5 }
+      { duration: 0.8, delay: 0.5 },
     );
     animate(
-      info.target.querySelectorAll("a"),
+      info.querySelectorAll("a"),
       { opacity: [0, 0.2, 0.8, 1] },
-      { duration: 0.8, delay: 0.8 }
+      { duration: 0.8, delay: 0.8 },
     );
   });
 };
@@ -61,14 +61,14 @@ export const contactsAnimations = () => {
 export const packsAnimations = () => {
   inView("#packs", (info) => {
     animate(
-      info.target.querySelectorAll("h2, h3"),
+      info.querySelectorAll("h2, h3"),
       { opacity: [0, 0.2, 0.8, 1] },
-      { duration: 0.8 }
+      { duration: 0.8 },
     );
     animate(
-      info.target.querySelectorAll("ul"),
+      info.querySelectorAll("ul"),
       { opacity: [0, 0.2, 0.8, 1] },
-      { duration: 0.8, delay: 0.5 }
+      { duration: 0.8, delay: 0.5 },
     );
   });
 };
@@ -76,14 +76,14 @@ export const packsAnimations = () => {
 export const portfolioAnimations = () => {
   inView("#portfolio", (info) => {
     animate(
-      info.target.querySelectorAll("h2"),
+      info.querySelectorAll("h2"),
       { opacity: [0, 0.2, 0.8, 1] },
-      { duration: 0.8 }
+      { duration: 0.8 },
     );
     animate(
-      info.target.querySelectorAll("ul"),
+      info.querySelectorAll("ul"),
       { opacity: [0, 0.2, 0.8, 1] },
-      { duration: 0.8, delay: 0.8 }
+      { duration: 0.8, delay: 0.8 },
     );
   });
 };
@@ -91,14 +91,14 @@ export const portfolioAnimations = () => {
 export const servicesAnimations = () => {
   inView("#services", (info) => {
     animate(
-      info.target.querySelectorAll("h2"),
+      info.querySelectorAll("h2"),
       { opacity: [0, 0.2, 0.8, 1] },
-      { duration: 0.8 }
+      { duration: 0.8 },
     );
     animate(
-      info.target.querySelectorAll("img, p"),
+      info.querySelectorAll("img, p"),
       { opacity: [0, 0.2, 0.8, 1] },
-      { duration: 0.8, delay: 0.5 }
+      { duration: 0.8, delay: 0.5 },
     );
   });
 };
@@ -106,14 +106,14 @@ export const servicesAnimations = () => {
 export const teamAnimations = () => {
   inView("#team", (info) => {
     animate(
-      info.target.querySelectorAll("h2"),
+      info.querySelectorAll("h2"),
       { opacity: [0, 0.2, 0.8, 1] },
-      { duration: 0.8 }
+      { duration: 0.8 },
     );
     animate(
-      info.target.querySelectorAll("ul"),
+      info.querySelectorAll("ul"),
       { opacity: [0, 0.2, 0.8, 1] },
-      { duration: 0.8, delay: 0.5 }
+      { duration: 0.8, delay: 0.5 },
     );
   });
 };

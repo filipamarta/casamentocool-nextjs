@@ -6,7 +6,7 @@ const portfolioList: PortfolioItem[] = [
     local: "Avis",
     year: "2023",
     names: "Rafaela e Pedro",
-    image: "2023_Rafaela&Pedro_Avis.png",
+    image: "2023_Rafaela_Pedro_Avis.png",
     testimonial:
       "Queridos Filipa e Filipe, não temos mesmo palavras para vos agradecer. Fizeram toda a diferença no nosso dia, foram a aposta certa e ganha. O ambiente que criaram esteve sempre como queríamos. Conseguiram gerir a parte da festa muito bem, agradando a toda a gente. Ouvi imensos comentários sobre o quão diferente (em bom) tinha sido o som. Vocês são os maiores, espero mesmo que nos continuemos a cruzar por aí. Não podíamos recomendar mais o vosso trabalho.",
   },
@@ -15,7 +15,7 @@ const portfolioList: PortfolioItem[] = [
     local: "Arraiolos",
     year: "2021",
     names: "Paulo e Cristiana",
-    image: "2021_Arraiolos_Paulo&Cristiana.png",
+    image: "2021_Arraiolos_Paulo_Cristiana.png",
     testimonial:
       "Mais uma vez um muito obrigado. Foram estrondosos. Ganharam fãs e musas! Vemo-nos por aí numa festa. (...) Se virem nas notícias um indivíduo a dançar todo doido e feliz nas Maldivas a culpa é vossa!",
   },
@@ -24,7 +24,7 @@ const portfolioList: PortfolioItem[] = [
     local: "Arraiolos",
     year: "2018",
     names: "Filipa e Joao",
-    image: "2018_Arraiolos_Filipa & Joao.png",
+    image: "2018_Arraiolos_Filipa_Joao.png",
     testimonial:
       "Gostámos imenso do vosso trabalho e sabendo que é sempre difícil agradar a todos, toda a gente adorou!!!",
   },
@@ -33,7 +33,7 @@ const portfolioList: PortfolioItem[] = [
     local: "Alcobaça",
     year: "2017",
     names: "Cláudia e Nuno",
-    image: "2017_Alcobaça_Claudia e Nuno.png",
+    image: "2017_Alcobaca_Claudia_Nuno.png",
     testimonial:
       "Foi mesmo incrível. Obrigada pela vossa presença e espectacular trabalho, adorei. Se pudessem ter continuado até ao meio dia tinha ficado a dançar até ao fim. Foi mesmo o melhor dia das nossas vidas e nunca nos esqueceremos.",
   },
@@ -42,7 +42,7 @@ const portfolioList: PortfolioItem[] = [
     local: "Gaia",
     year: "2017",
     names: "Inês e Lieven",
-    image: "2017_Gaia_Inês&Lieven.png",
+    image: "2017_Gaia_Ines_Lieven.png",
     testimonial:
       "Nós simplesmente adorámos o vosso trabalho, estamos super contentes com a música da nossa festa (a música é importante para nós 🙂) até o mix pimba caiu bem (/shame) mas para nós não foi só a música que foi ótima, mas também a vossa atitude hands-on e simpatia 🙂 não sei como dizer em português, mas it seemed like we all kind of clicked. Mais uma vez obrigada pelo excelente trabalho!",
   },
