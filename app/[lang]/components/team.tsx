@@ -49,16 +49,6 @@ export default function Team({
                   </Link>
                 </li>
                 <li>
-                  <Link href="https://www.facebook.com/phizzdjset">
-                    <Image
-                      src="/icon-facebook.svg"
-                      alt={dictionary.team1.facebook}
-                      width={SOCIAL_MEDIA_ICON_WIDTH}
-                      height={SOCIAL_MEDIA_ICON_HEIGHT}
-                    />
-                  </Link>
-                </li>
-                <li>
                   <Link href="https://www.mixcloud.com/_Phizz/">
                     <Image
                       src="/icon-mixcloud.svg"

@@ -29,7 +29,7 @@ export default function Services({
           />
           <p>{dictionary.service1.name}</p>
         </li>
-        <li>
+        {/* <li>
           <Image
             src="/services-vj.svg"
             alt={dictionary.service1.imgAltText}
@@ -37,7 +37,7 @@ export default function Services({
             height={SERVICE_IMAGE_WIDTH_AND_HEIGHT}
           />
           <p>{dictionary.service2.name}</p>
-        </li>
+        </li> */}
         <li>
           <Image
             src="/services-travel-expenses.svg"

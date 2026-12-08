@@ -1,14 +1,20 @@
 .card {
-  width: 80%;
+  width: 100%;
   min-height: 200px;
-  padding: 4rem;
-  border-radius: 30px;
+  padding: 1.4rem;
+  border-radius: 10px;
   display: flex;
   flex-direction: column;
   background-color: white;
   color: var(--green500);
-  cursor: grab;
   user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+  box-sizing: border-box;
+}
+
+.card:active {
+  cursor: grabbing;
 }
 
 .weddingPhoto {
@@ -16,12 +22,17 @@
   flex-direction: row;
   align-items: center;
   text-align: left;
+  box-sizing: border-box;
 }
 
 .weddingPhoto img {
-  width: auto !important;
+  width: 100px;
+  height: auto;
   border-radius: 100%;
   margin-right: 20px;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
 }
 
 .weddingPhotoText p {
@@ -30,24 +41,9 @@
 
 .card blockquote {
   text-align: left;
-  margin-top: 30px;
-  font-size: var(--font-size-lg);
-}
-
-/* Tablet and Smaller Desktop */
-@media (min-width: 701px) and (max-width: 991px) {
-  .card {
-    width: 90%;
-    padding: 3rem;
-  }
-
-  .weddingPhoto img {
-    width: 150px;
-    height: 150px;
-  }
-  .card blockquote {
-    font-size: var(--font-size-md);
-  }
+  margin-top: 20px;
+  font-size: var(--font-size-sm);
+  box-sizing: border-box;
 }
 
 /* Mobile */
@@ -64,11 +60,5 @@
   .weddingPhoto img {
     margin-right: 0;
     margin-bottom: 12px;
-    width: 150px;
-    height: 150px;
-  }
-  .card blockquote {
-    margin-top: 20px;
-    font-size: var(--font-size-md);
   }
 }

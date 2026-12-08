@@ -6,7 +6,8 @@
   background-color: var(--green500);
   color: white;
   padding: 10rem 0;
-  grid-gap: 50px;
+  gap: 50px;
+  overflow: hidden;
 }
 
 .portfolio h2 {
@@ -14,28 +15,152 @@
   margin: 0 1rem;
 }
 
-.portfolio .portfolioWrapper {
+.portfolioWrapper {
   position: relative;
-  top: 0;
-}
-
-.portfolio > div {
   width: 100%;
+  max-width: 1200px;
+  height: 1100px;
+  margin: 0 auto;
 }
 
-.portfolio ul {
+/* Individual cards */
+
+.portfolioCard {
+  position: absolute;
+  width: 340px;
+  opacity: 0;
+  transform-origin: center center;
+}
+
+/* Card positions */
+
+.portfolioCard:nth-child(1) {
+  top: 2%;
+  left: 8%;
+}
+
+.portfolioCard:nth-child(2) {
+  top: 12%;
+  right: 8%;
+}
+
+.portfolioCard:nth-child(3) {
+  top: 30%;
+  left: 35%;
+}
+
+.portfolioCard:nth-child(4) {
+  top: 43%;
+  left: 5%;
+}
+
+.portfolioCard:nth-child(5) {
+  top: 52%;
+  right: 5%;
+}
+
+.portfolioCard:nth-child(6) {
+  top: 70%;
+  left: 32%;
+}
+
+.portfolioCard:nth-child(7) {
+  top: 78%;
+  left: 5%;
+}
+
+.portfolioCard:nth-child(8) {
+  top: 85%;
+  right: 5%;
+}
+
+.portfolioCard {
+  position: absolute;
+  width: 340px;
+  opacity: 0;
+  transform-origin: center center;
+}
+
+.draggableCard {
   width: 100%;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
 }
 
-.portfolio ul li {
-  display: flex;
-  align-items: center;
+.draggableCard:active {
+  cursor: grabbing;
+}
+
+/* Tablet */
+
+@media (min-width: 701px) and (max-width: 991px) {
+  .portfolioWrapper {
+    height: 1300px;
+  }
+
+  .portfolioCard {
+    width: 300px;
+  }
 }
 
 /* Mobile */
+
 @media (max-width: 700px) {
   .portfolio {
     padding: 5rem 0;
-    grid-gap: 60px;
+    gap: 50px;
+  }
+
+  .portfolioWrapper {
+    height: 1500px;
+  }
+
+  .portfolioCard {
+    width: 75%;
+    max-width: 300px;
+  }
+
+  .portfolioCard:nth-child(1) {
+    top: 1%;
+    left: 5%;
+  }
+
+  .portfolioCard:nth-child(2) {
+    top: 13%;
+    right: 3%;
+  }
+
+  .portfolioCard:nth-child(3) {
+    top: 26%;
+    left: 5%;
+  }
+
+  .portfolioCard:nth-child(4) {
+    top: 39%;
+    right: 3%;
+    left: auto;
+  }
+
+  .portfolioCard:nth-child(5) {
+    top: 52%;
+    left: 5%;
+  }
+
+  .portfolioCard:nth-child(6) {
+    top: 65%;
+    right: 3%;
+    left: auto;
+  }
+
+  .portfolioCard:nth-child(7) {
+    top: 78%;
+    left: 5%;
+  }
+
+  .portfolioCard:nth-child(8) {
+    top: 88%;
+    right: 3%;
+    left: auto;
   }
 }

@@ -44,7 +44,7 @@ export default function Footer({
             />
           </Link>
         </li>
-        <li>
+        {/*  <li>
           <Link href="https://www.facebook.com/casamentocool">
             <Image
               src="/icon-facebook.svg"
@@ -53,7 +53,7 @@ export default function Footer({
               height={SOCIAL_MEDIA_ICON_HEIGHT}
             />
           </Link>
-        </li>
+        </li> */}
       </ul>
       <p>{dictionary.madeBy}</p>
       <p>{dictionary.copyright}</p>
