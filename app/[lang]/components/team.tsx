@@ -131,6 +131,17 @@ export default function Team({
           </div>
         </li>
       </ul>
+      <div className={styles.teamImages}>
+        <div>
+          <Image src="/team_banner_1.jpg" alt="" width={1500} height={844} />
+        </div>
+        <div>
+          <Image src="/team_banner_2.jpg" alt="" width={1500} height={844} />
+        </div>
+        <div>
+          <Image src="/team_banner_3.jpg" alt="" width={1500} height={844} />
+        </div>
+      </div>
     </section>
   );
 }

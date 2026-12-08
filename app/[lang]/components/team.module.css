@@ -66,6 +66,26 @@
   transition: background-color 0.3s ease-in-out;
 }
 
+.team .teamImages {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 4rem;
+}
+
+.team .teamImages > div {
+  flex: 1;
+  min-width: 300px;
+}
+
+.team .teamImages img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 /* Tablet and Smaller Desktop */
 @media (min-width: 701px) and (max-width: 991px) {
   .team {
@@ -106,5 +126,25 @@
   .team > ul > li .socialMediaList {
     align-items: center;
     justify-content: center;
+  }
+
+  .team .teamImages {
+    gap: 10px;
+    justify-content: flex-start;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .team .teamImages::-webkit-scrollbar {
+    display: none;
+  }
+
+  .team .teamImages > div {
+    flex: 0 0 85%;
+    min-width: 85%;
+    scroll-snap-align: start;
   }
 }

@@ -9,12 +9,12 @@
     "title": "get to know us a bit",
     "team1": {
       "name": "Filipa Marta",
-      "djName": "Dj PHIZZ",
+      "djName": "Dj phizz",
       "imgAltText": "Filipa Marta aka Phizz",
       "instagram": "Phizz on Instagram",
       "facebook": "Phizz on Facebook",
       "mixcloud": "Phizz on Mixcloud",
-      "subtitle": "Phizz is a dj from Lisbon who tries to inspire you to dance to indie, electro, synthpop and R&B. On a day-to-day basis, she's Filipa Marta, a frontend developer who makes cute websites and apps.",
+      "subtitle": "Phizz is a dj from Lisbon who tries to inspire you to dance to indie, electro, synthpop, world music and R&B. On a day-to-day basis, she's Filipa Marta, a frontend developer who makes cute websites and apps, she is part of the micro-collective of DJs louva-a-deus, and she makes ceramics and wood working.",
       "description": "Djing began in 2011 and since then he has played at various Portuguese nightclubs and festivals, including Musicbox, The Garden Rooftop, Damas, Lounge, Incógnito, Purex, 49 ZDB, Primeiro Andar, Kiosks (Time Out, Bananacafe, Bambu), Plano B, O Bom o Mau e o Vilão, . G, ILGA, DocLisboa Festival 2012 and 2013, IndieLisboa Festival 2013 and 2014, MUVI Lisboa Festival 2014, Vodafone Paredes de Coura Festival 2013, Arraial Pride 2015, Queer As Fuck 2017, Lisbon Feminist Festival 2018 and 2019."
     },
     "team2": {
@@ -69,22 +69,22 @@
     "carouselImgAriaLabel": "Those who have already married with us"
   },
   "packs": {
-    "subtitle": "as nossas condições",
-    "stepsTitle": "#casamentocool por etapas:",
+    "subtitle": "our terms",
+    "stepsTitle": "#casamentocool by steps (we can also be present during the ceremony)",
     "step1": {
       "stepNumber": "1",
       "imgAltText": "Cocktail with Casamento cool",
-      "description": "recepção aos convidados com muito indie e músicas do mundo, estilo sunset e boa vibe"
+      "description": "reception for guests featuring lots of indie and world music, a sunset vibe, and a great atmosphere"
     },
     "step2": {
       "stepNumber": "2",
       "imgAltText": "Dinner with Casamento cool",
-      "description": "refeição com música mais calma dentro do jazz, bossa nova, fado e algum indie folk"
+      "description": "meal accompanied by mellow music—jazz, bossa nova, fado, and some indie folk"
     },
     "step3": {
       "stepNumber": "3",
       "imgAltText": "Party with Casamento cool",
-      "description": "baile até de madrugada com indie rock e electrónico, synthpop, R&B, alguma música dos anos 80 e 90"
+      "description": "dance until dawn to indie rock, electronic music, synthpop, worldmusic, R&B, and some music from the '80s and '90s"
     },
     "pack1": {
       "title1": "pack",

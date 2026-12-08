@@ -28,7 +28,6 @@ export default function Header({
           alt={dictionary.logoAltText}
           width={54}
           height={24}
-          priority
         />
       </Link>
       <ul>

@@ -54,7 +54,6 @@ const TopCarousel = ({
                 alt={name}
                 width={width}
                 height={height}
-                priority
                 style={{
                   height: "auto",
                   width: "100%",
@@ -69,7 +68,7 @@ const TopCarousel = ({
         <Image
           src="/icon-arrow.svg"
           aria-hidden="true"
-          alt="icon arrow"
+          alt=""
           width={53}
           height={30}
         />

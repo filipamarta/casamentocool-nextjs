@@ -9,12 +9,12 @@
     "title": "conhece-nos um bocadinho",
     "team1": {
       "name": "Filipa Marta",
-      "djName": "Dj PHIZZ",
+      "djName": "Dj phizz",
       "imgAltText": "Filipa Marta aka Phizz",
       "instagram": "Phizz no Instagram",
       "facebook": "Phizz no Facebook",
       "mixcloud": "Phizz no Mixcloud",
-      "subtitle": "Phizz é uma dj de Lisboa, que tenta inspirar-vos a dançar indie, electro, synthpop e R&B. No dia-a-dia é Filipa Marta, uma frontend developer que faz websites e apps bem catitas.",
+      "subtitle": "Phizz é uma dj de Lisboa, que tenta inspirar-vos a dançar indie, electro, synthpop, músicas do mundo e R&B. No dia-a-dia é Filipa Marta, uma frontend developer que faz websites e apps bem catitas, faz parte do micro-coletivo de DJs louva-a-deus, faz cerâmica e marcenaria.",
       "description": "O Djing começou em 2011 e desde então passou por várias mesas de mistura da noite portuguesa e de festivais, entre eles, Musicbox, The Garden Rooftop, Damas, Lounge, Incógnito, Purex, 49 ZDB, Primeiro Andar, Quiosques (Time Out, Bananacafe, Bambu), Plano B, O Bom o Mau e o Vilão, .G, ILGA, Festival DocLisboa 2012 e 2013, Festival IndieLisboa 2013 e 2014, Festival MUVI Lisboa 2014, Festival Vodafone Paredes de Coura 2013, Arraial Pride 2015, Queer As Fuck 2017, Festival Feminista de Lisboa 2018 e 2019."
     },
     "team2": {
@@ -39,7 +39,7 @@
   "about": {
     "text1": "de certeza que já foram a casamentos onde a festa acabou mais cedo pela banda sonora não ser apropriada ou que acabaram a dançar o “apita o comboio” porque foram levados pelo arrastão.",
     "text2": "a música não é acessória e num dia tão especial tem que ser dinâmica, divertida, que ponha os convidados a dançar e que faça valer até de madrugada a festa que prepararam.",
-    "text3": "nós juntamo-nos para vos proporcionar esse dia, somos dois dj’s profissionais - PHIZZ e Castor Mateus - e vestimos a pele casamento cool."
+    "text3": "nós juntamo-nos para vos proporcionar esse dia, somos dois dj’s profissionais - PHIZZ e Castor Mateus - e vestimos a pele casamento cool. Estamos no universo do indie rock e electrónico, pop, músicas do mundo, jazz, bossa nova, R&B, e algum 80's, 90's."
   },
   "services": {
     "subtitle": "o que fazemos",
@@ -70,7 +70,7 @@
   },
   "packs": {
     "subtitle": "as nossas condições",
-    "stepsTitle": "#casamentocool por etapas:",
+    "stepsTitle": "#casamentocool por etapas (também podemos estar presentes durante a cerimónia)",
     "step1": {
       "stepNumber": "1",
       "imgAltText": "Casamento cool no cocktail",

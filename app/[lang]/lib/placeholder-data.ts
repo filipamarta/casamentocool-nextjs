@@ -2,6 +2,24 @@ import { HeroImage, PortfolioItem } from "./definitions";
 
 const portfolioList: PortfolioItem[] = [
   {
+    id: 20,
+    local: "Avis",
+    year: "2026",
+    names: "Sérgio e Ghonche",
+    image: "2026_Sergio&Ghonche_Avis.png",
+    testimonial:
+      "(...) Queríamos dizer-vos um sentido obrigado por tudo ontem, ajudaram a fazer o nosso dia muito especial. Adorámos.",
+  },
+  {
+    id: 19,
+    local: "Lisboa",
+    year: "2026",
+    names: "Joana e Sebastião",
+    image: "2026_Joana&Sebastiao_Lisboa.png",
+    testimonial:
+      "Filipa e Filipe, Queríamos agradecer-vos uma vez mais por tornarem o nosso casamento tão musical e ao nosso gosto. Desde o cocktail à pista de dança, a vossa música foi sempre a escolha certa para o momento certo e extensamente elogiada. É de facto possível pôr toda gente a dançar em casamentos sem Quim Barreiros, Abba, ou Macarena. (...)",
+  },
+  {
     id: 18,
     local: "Avis",
     year: "2023",
@@ -18,15 +36,6 @@ const portfolioList: PortfolioItem[] = [
     image: "2021_Arraiolos_Paulo_Cristiana.png",
     testimonial:
       "Mais uma vez um muito obrigado. Foram estrondosos. Ganharam fãs e musas! Vemo-nos por aí numa festa. (...) Se virem nas notícias um indivíduo a dançar todo doido e feliz nas Maldivas a culpa é vossa!",
-  },
-  {
-    id: 10,
-    local: "Arraiolos",
-    year: "2018",
-    names: "Filipa e Joao",
-    image: "2018_Arraiolos_Filipa_Joao.png",
-    testimonial:
-      "Gostámos imenso do vosso trabalho e sabendo que é sempre difícil agradar a todos, toda a gente adorou!!!",
   },
   {
     id: 9,
@@ -77,12 +86,14 @@ const portfolioList: PortfolioItem[] = [
       image: '/2017_Alcobaça_Claudia e Nuno.png',
     },
     {
-      id: 10,
-      local: 'Arraiolos',
-      year: '2018',
-      names: 'Filipa e Joao',
-      image: '',
-    },
+    id: 10,
+    local: "Arraiolos",
+    year: "2018",
+    names: "Filipa e Joao",
+    image: "2018_Arraiolos_Filipa_Joao.png",
+    testimonial:
+      "Gostámos imenso do vosso trabalho e sabendo que é sempre difícil agradar a todos, toda a gente adorou!!!",
+  },
     {
       id: 11,
       local: 'Torres Vedras',
@@ -153,6 +164,13 @@ const heroImages: HeroImage[] = [
   },
   {
     id: 4,
+    image: "hero-banner-5.jpg",
+    name: "Casamento cool",
+    width: 1500,
+    height: 844,
+  },
+  {
+    id: 5,
     image: "hero-banner-4.jpg",
     name: "Casamento cool",
     width: 1500,
